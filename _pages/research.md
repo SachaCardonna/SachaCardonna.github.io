@@ -779,7 +779,7 @@ Numerical experiments on the sphere assess accuracy and discontinuity transport 
   </div>
     <div class="pub-line">
       <span class="pub-authors"><span class="lead-author">S. Cardonna</span>, D. Lannes, F. Marche &amp; F. Vilar</span>
-      <span class="pub-title">A well-balanced monolithic DG/FV--ALE method for shallow-water flows on moving meshes</span>
+      <span class="pub-title">A well-balanced monolithic DG/FV-ALE method for shallow-water flows on moving meshes</span>
       <span class="pub-tail"><i>In preparation</i></span>
     </div>
   </summary>
@@ -845,6 +845,7 @@ Numerical experiments on the sphere assess accuracy and discontinuity transport 
   <div class="pub-links">
     <a href="{{ site.url }}/files/publications/semi_implicit_involution_preserving.pdf">PDF</a>
     <a href="https://hal.science/hal-05880161">HAL</a>
+    <a href="https://arxiv.org/abs/2611.35939">arXiv</a>
   </div>
 
   <div class="pub-abstract">
@@ -935,6 +936,7 @@ different structural mechanisms.
   <div class="pub-links">
     <a href="{{ site.url }}/files/publications/constrained_ale_involution_preserving.pdf">PDF</a>
     <a href="https://hal.science/hal-05804768">HAL</a>
+    <a href="https://arxiv.org/abs/2611.12188">arXiv</a>
   </div>
 
   <div class="pub-abstract">
