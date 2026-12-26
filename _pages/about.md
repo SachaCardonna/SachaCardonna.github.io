@@ -28,12 +28,12 @@ I enjoy working across the entire process: from studying, selecting and/or deriv
   <article>
     <span class="timeline-dot" aria-hidden="true"></span>
     <div class="timeline-content"><h3>Numerical analysis</h3>
-    <p>High-order finite element and discontinuous Galerkin methods, subcell schemes, hybrid high-order discretizations, well-balanced, entropy-preserving and structure-preserving methods, Arbitrary Lagrangian–Eulerian approaches, methods on manifolds and variational physics-informed neural methods...</p></div>
+    <p>High-order finite element and discontinuous Galerkin methods, subcell schemes, hybrid discretizations, well-balanced, entropy-preserving and structure-preserving methods, Summation-by-Parts operators, Arbitrary Lagrangian–Eulerian approaches, exterior calculus, methods on manifolds and variational physics-informed neural methods...</p></div>
   </article>
   <article> 
     <span class="timeline-dot" aria-hidden="true"></span>
     <div class="timeline-content"><h3>Scientific computing</h3>
-    <p>Object-oriented and generic programming, CPU–GPU co-processing and parallel computing...</p></div>
+    <p>Object-oriented and generic programming, CPU–GPU co-processing, parallel computing, quantum computing...</p></div>
   </article>
   <article>
     <span class="timeline-dot" aria-hidden="true"></span>
